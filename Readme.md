@@ -1,4 +1,4 @@
- === Search File Tool (Python) ===
+ === Search File Tool[SF.py] (Python) ===
 
 A simple Python script to search for files by name in the system.
 It uses the **pathlib** library to handle paths and files.
@@ -34,12 +34,12 @@ It uses the **pathlib** library to handle paths and files.
 1. Save the script as:
 
    ```
-   search_file.py
+   SF.py
    ```
 2. Run from terminal (Linux/Mac) or PowerShell (Windows):
 
    ```bash
-   python search_file.py
+   python SF.py
    ```
 3. Follow the prompts:
 
@@ -90,3 +90,4 @@ result 2 there is file:
    extension: .docx
    size: 18200 bytes
 ```
+
